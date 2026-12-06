@@ -1,0 +1,18 @@
+Package: gallus-commander
+Architecture: armhf
+Version: 0.8.5
+Priority: optional
+Section: utils
+Maintainer: Reto Waldvogel <gallus@eul.ch>
+Installed-Size: 13260
+Filename: pool/main/gallus-commander_0.8.5_armhf.deb
+Size: 5568246
+MD5sum: f4fd5c0e5b1997a1e08d19fdb7bce20a
+SHA1: c598e8986170ca8fb1e10c5882da438f919458b0
+SHA256: e6a83b5f40809dcb74aab0c951a05d4359b8a03a60eaf4033385702b579997b6
+SHA512: eced75ad9d31521a2b91a6be09ebf9cd265e80e9942c028b164abcc6df6dcef1a53da5d3f6fa655d1f07d6a3c5822e5004911326eeb80c227b6cdf0a3b87e099
+Description: Dateimanager für das Terminal im Stil des Norton Commander.
+ Zwei Panels, gespeicherte Verbindungen (SFTP, FTP, FTPS, SMB, WebDAV),
+ Archive wie Verzeichnisse, Suche, Vergleich, Benutzermenü.
+ Eine einzelne statische Programmdatei ohne Abhängigkeiten.
+

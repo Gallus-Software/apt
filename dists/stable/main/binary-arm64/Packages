@@ -1,0 +1,18 @@
+Package: gallus-commander
+Architecture: arm64
+Version: 0.8.5
+Priority: optional
+Section: utils
+Maintainer: Reto Waldvogel <gallus@eul.ch>
+Installed-Size: 12748
+Filename: pool/main/gallus-commander_0.8.5_arm64.deb
+Size: 5236176
+MD5sum: 0874d43f1a00586cdea39697dff8244a
+SHA1: 4e09f2510d2a1137d6859849add8611ec350dcf0
+SHA256: 2595178592f90febff5a4ec5eb81d1f023f2d01baac8d6fc3d3d3a4455b9a591
+SHA512: 1e0ff986fb4778095a6684df2edcd3d4b61b6fcc098b81eb4134a614156ceca0c0969d071b701564af931f7c9df2a1950c8d71544f2da50a7817963672bf9939
+Description: Dateimanager für das Terminal im Stil des Norton Commander.
+ Zwei Panels, gespeicherte Verbindungen (SFTP, FTP, FTPS, SMB, WebDAV),
+ Archive wie Verzeichnisse, Suche, Vergleich, Benutzermenü.
+ Eine einzelne statische Programmdatei ohne Abhängigkeiten.
+

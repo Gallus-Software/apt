@@ -1,0 +1,59 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64 armhf
+Codename: stable
+Components: main
+Date: Sun, 06 Dec 2026 11:43:54 +0000
+Description: Gallus-Commander, a terminal file manager
+Label: Gallus-Commander
+Origin: Gallus-Software
+Suite: stable
+MD5Sum:
+ bfa28049a2e2ebed43418c0c65375936              222 Release
+ e7bf14f98011a28ad7bad669f9d76c00              794 main/binary-amd64/Packages
+ d3cbcb2f4655652f6d18a46e9218f8c4              578 main/binary-amd64/Packages.gz
+ 5c309530e8a39fde9b3714e413fed145              794 main/binary-arm64/Packages
+ dd12c224b233ffe33b91c8b501e9dc18              577 main/binary-arm64/Packages.gz
+ 3e7fe132f001b947ab82298091429cd6              794 main/binary-armhf/Packages
+ ccc00951a41dae89a0db3fd7ddb0b3d4              578 main/binary-armhf/Packages.gz
+SHA1:
+ 4f8674ccd74a1503459be31ebb3a9ff630b68b28              222 Release
+ c4f30a0796bca33456fcbeb3e3d936636796c7a4              794 main/binary-amd64/Packages
+ bbabed99bb54990a1e9cbc4ad72f93c68a309249              578 main/binary-amd64/Packages.gz
+ e8fb82d4644dda3dbcf81aee7e7a2a3ac79d4703              794 main/binary-arm64/Packages
+ 128e396ebb253597cc3e59c3c03d684fcc50a1bf              577 main/binary-arm64/Packages.gz
+ 5a0b290ae43cdea4bcb2bfdf949ce3573d276a0b              794 main/binary-armhf/Packages
+ fb127b24b9d3e23ae51b6e092c7702ada7e05d27              578 main/binary-armhf/Packages.gz
+SHA256:
+ b95405944c908e3e8b895f68c5f0dd9874e05db4cf0c5fc56771b4e06dfe9620              222 Release
+ 593396628ca448eadf47baf7f850dfe2a417f46506ff29b952793200c073186b              794 main/binary-amd64/Packages
+ aa46d16a6be1a2db19910322baee85d05690ffcc9eef8c22a8a5c5e6e49c0f70              578 main/binary-amd64/Packages.gz
+ ff2fa07751b3eb0e12dcdbe3bb2f8fe3a6602157659ce32d296c2c2d772a1341              794 main/binary-arm64/Packages
+ baab71ffe75b9d08c224d5887c84c6ea8e9fbefe7218a35ae6920f44da8d8d5a              577 main/binary-arm64/Packages.gz
+ 9afc60de50ed4aa0f0de125426c340625a7aa5d28eee0d3fcc971e81bb1a7fc9              794 main/binary-armhf/Packages
+ a2edead4d88ef586daaa05801ee9e59601462260d7f045c70aea05b8202891c5              578 main/binary-armhf/Packages.gz
+SHA512:
+ b1617eeff3f49c14716151a6a91bc3514c2aa4aa208faddac919bf15decd3e3d3cc6d3d8514bf843530b4506ddf608940ac0e9cdcc7fa3bfc7b68eb52eccacd2              222 Release
+ af94e2a45561736ce97ede478283b51194fee0c7a93c7ebd9e296b90f4bd93d61f36c98a70c0c41aecf48d23abc3e9bb6139f61db704825bb0ec467072a4e2e6              794 main/binary-amd64/Packages
+ 6c58611af699eb13784a1aaed1af2180f9c29a30d61eb65ba603b2c7fc3a1b3b347fb2d464453462aec0dab7e7d89c85bab1ccbb2f473e626b1856db051e3c52              578 main/binary-amd64/Packages.gz
+ 1667270dd85ed0d5c415f62e084cb4c872462a09987a2c36fbb2ebc4bdaed56dc500a659a1396f789c41fd99e2a0565f6d1cea9c66909805991917bff2740dd1              794 main/binary-arm64/Packages
+ 20fa582efc44d60184ffbda91ebcf82cdec6634cd21315f4acc7ae78eb6074d979ac3e41bcd255d1d764d6c35114a7004a0c2d320a5ddc3b9734b97c50a56769              577 main/binary-arm64/Packages.gz
+ 63ddcd32c16b8de3251e95b821a73ab7ca9ad42b473e9751122b330ed414a55606bcc0ae9bd0b72be3bd38ad51a133d1ffffcacbcdb07f084462935f2acc8bb3              794 main/binary-armhf/Packages
+ bc4a162f269ed770b5d5eea87a123a893e9214f13725705388dad51df59297e1949f65ad927c7874fdf7b15d8e3f4967c90eda65a228f2bb68bb42d74644b222              578 main/binary-armhf/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEY5cL8BeUbEXaoYitSHc45YAHqjwFAmsVSnoACgkQSHc45YAH
+qjy1Mw/+NyTUzwHzBgz8FsnNqKZi0BwK4118iS9f+90HDRl8XBpXFMOHlifXqrGl
+h1ZZmfhks0hlk4f/l53EA3aVwNYQaK/oeezbUpGQK8cGb7XhuYNrxGIgqQiJqGLf
+pF9Dp3lYL4qge3BLYV4A3nBRE0VXg9pucSA2Qd1MZVTCtFWM5K63b3IZaIrTe+p/
+IpLtu3b6BEhb1nOGvFcxJYtJhB/xqy5IQFIlE4OXpCY6t+gNSgThIQ6XK3YsbNWW
+jiekFgJkr1Zkf74WaLrpEYtTwVusDYiD02rHHH4+cK5uyrk0vqqrrmDZefrOIwp4
+0JJ3yRiXs9U3EoPf5APKuaJ7D3cceiOmNCBelkPJJvUbrEBYMkgaNwGsp8fe1CBw
+XIbJSRPNnmS7v3GX2jw5SqnmATcFP3hG3L09CO7aiOMqhjCWw4XFdVH+XLS90Znm
+O6A8N1XsGKCZp5UHJMnswXMeP/IIgE7DQHitiloXmE1fQkourqnqK00E3mmC/OXn
+KvOEx4iFxkwyQnJ208ps7J1++kP0DSAz1zgUZiEbBMkFVkXtYpwPQ3eXHlEh3poR
+TyW+kgE0fFDYoSuC7Yrx8LlE84915kPpyxplSxliarypacZsZtK+wBu3gIaUoDJv
+AbPUKdpB5MxFLMKLKonBz6vV8AOifra5DRObseFA/asJxcVEmcE=
+=bViu
+-----END PGP SIGNATURE-----
