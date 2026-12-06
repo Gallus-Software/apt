@@ -3,10 +3,7 @@
 Signed apt repository for [Gallus-Commander](https://github.com/Gallus-Software/gallus-commander) (`gcom`), a dual-panel terminal file manager for Linux. Architectures: amd64, arm64, armhf.
 
 ```sh
-sudo install -d -m 0755 /etc/apt/keyrings
-sudo curl -fsSL https://gallus-software.github.io/apt/gallus-software.asc -o /etc/apt/keyrings/gallus-software.asc
-echo "deb [signed-by=/etc/apt/keyrings/gallus-software.asc] https://gallus-software.github.io/apt stable main" | sudo tee /etc/apt/sources.list.d/gallus-software.list
-sudo apt update
+curl -fsSL https://gallus-software.github.io/apt/setup.sh | sudo sh
 sudo apt install gallus-commander
 ```
 
